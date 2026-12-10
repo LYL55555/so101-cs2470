@@ -1,0 +1,9 @@
+.venv/
+.cache/
+vendor/
+models/
+outputs/
+datasets/
+__pycache__/
+*.pyc
+preservation-baseline.json

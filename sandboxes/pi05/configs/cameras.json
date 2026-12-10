@@ -1,0 +1,16 @@
+{
+  "width": 640,
+  "height": 480,
+  "fps": 30,
+  "recording_fps": 15,
+  "cameras": {
+    "camera1": {
+      "role": "fixed",
+      "unique_id": ""
+    },
+    "camera2": {
+      "role": "wrist",
+      "unique_id": ""
+    }
+  }
+}

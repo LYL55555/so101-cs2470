@@ -1,0 +1,12 @@
+.venv-convert/
+.cache/
+models/
+datasets/
+outputs/
+vendor/**
+!vendor/**/
+# The native checkpoint loader needs this exact resize helper on a fresh clone.
+!vendor/official/LICENSE
+!vendor/official/packages/openpi-client/src/openpi_client/image_tools.py
+__pycache__/
+*.pyc
